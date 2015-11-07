@@ -19,7 +19,7 @@ Transrate
 
 cite:
 
-DIAMOND[https://github.com/bbuchfink/diamond] - BLAST-like mapping
+[DIAMOND](https://github.com/bbuchfink/diamond) - BLAST-like mapping
 
 cite: 
 
