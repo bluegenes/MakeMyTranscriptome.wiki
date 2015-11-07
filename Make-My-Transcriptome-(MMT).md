@@ -1,13 +1,13 @@
-MMT is a standard pipeline for doing _de novo_ transcriptomics. It is composed of three principle tools: an Assembly pipeline responsible for creating an assembly from reads, an Annotation pipeline responsible for gathering relevant information relating to your transcripts from multiple databases, and an Expression pipeline responsible for identifying differentially expressed transcripts and genes in your reads. Each tool can be run individually, or all three can be executed as a single virtual tool, Full. 
+MakeMyTranscriptome (MMT) is an automated pipeline for _de novo_ transcriptomics. It is composed of four principle tools: an Assembly module responsible for assembling reads into a transcriptome, a Quality module to assess the quality of that transcriptome using common length-based and annotation-based metrics (and simplify by removing low-coverage transcripts?), an Annotation module responsible for annotating the transcriptome using ORF-prediction and BLAST-style mappings to multiple databases, and finally, an Expression module responsible for identifying differentially expressed transcripts and genes. Each tool can be run individually, or all four can be executed as a single virtual tool, Full. 
 
 
 
 ## Input Output Overview
-In order to run MMT, simply call it using...  
+In order to run MMT, call it using...  
 ```
 python pipeline.py [TOOL_SELECTOR] [ARGUMENTS]  
 ``` 
-The [TOOL_SELECTOR] argument is what is used to specify what should be done by MMT. Accepted values are "assembly", "annotation", "expression", and "full". Using "assembly" will  execute the assembly tool, using "annotation" will execute the annotation tool, and using "expression" will execute the expression tool. Using "full" will execute the assembly tool, followed by the expression tool and the annotation tool.
+The [TOOL_SELECTOR] argument is what is used to specify what should be done by MMT. Using "assembly" will  execute the assembly tool, "quality" will execute the quality tool, "annotation" will execute the annotation tool, and "expression" will execute the expression tool. Using "full" will execute the assembly tool, followed by the quality, expression, and annotation tools.
 
 Regardless of what parameters are used or what tools are run, the following out_dir will be generated.
 
@@ -21,7 +21,7 @@ out_dir
     run.log - A log specifying when specific jobs were started/finished.
 ```
 
-For further information. consult the individual wiki pages for each of the tool options
+For further information. consult the wiki pages for each of the individual modules
 
 [Full](Full_tool)  
 [Assembly](Assembly_tool)  
