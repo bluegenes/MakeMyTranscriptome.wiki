@@ -3,16 +3,18 @@ This is like a references page is where we will thank the people who built the t
 ## Assembly Module
 [Prinseq](http://prinseq.sourceforge.net)
 
-[Trimmomatic]
+[Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic)
+[doi:10.1093/bioinformatics/btu170](http://dx.doi.org/10.1093/bioinformatics/btu170)
 
 Khmer? (diginorm)
 
-Trinity
+[Trinity](http://trinityrnaseq.github.io)
 
 ## Quality Module
-BUSCO
+[BUSCO](http://buscos.ezlab.org)
 
-Transrate
+[Transrate](http://hibberdlab.com/transrate/); 
+[preprint](http://biorxiv.org/content/early/2015/06/27/021626)
 
 ## Annotation Module
 [Transdecoder](https://transdecoder.github.io)- ORF prediction
@@ -44,4 +46,3 @@ DESeq2
 EdgeR
 
 Sleuth?
-
