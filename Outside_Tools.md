@@ -4,26 +4,23 @@ This is like a references page is where we will thank the people who built the t
 [Prinseq](http://prinseq.sourceforge.net)
 
 [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic)
-[doi:10.1093/bioinformatics/btu170](http://dx.doi.org/10.1093/bioinformatics/btu170)
+doi:[10.1093/bioinformatics/btu170](http://dx.doi.org/10.1093/bioinformatics/btu170)
 
 Khmer? (diginorm)
 
-[Trinity](http://trinityrnaseq.github.io)
+[Trinity](http://trinityrnaseq.github.io) | doi:
 
 ## Quality Module
-[BUSCO](http://buscos.ezlab.org)
+[BUSCO](http://buscos.ezlab.org) | doi:[10.1093/bioinformatics/btv351](http://dx.doi.org/10.1093/bioinformatics/btv351)
 
-[Transrate](http://hibberdlab.com/transrate/); 
-[preprint](http://biorxiv.org/content/early/2015/06/27/021626)
+[Transrate](http://hibberdlab.com/transrate/)  |  [bioRxiv preprint](http://biorxiv.org/content/early/2015/06/27/021626)
 
 ## Annotation Module
 [Transdecoder](https://transdecoder.github.io)- ORF prediction
 
 cite:
 
-[DIAMOND](https://github.com/bbuchfink/diamond) - BLAST-like mapping
-
-cite: Nature Methods 12, 59–60 (2015) | [doi:10.1038/nmeth.3176](http://dx.doi.org/10.1038/nmeth.3176)
+[DIAMOND](https://github.com/bbuchfink/diamond) | doi:[10.1038/nmeth.3176](http://dx.doi.org/10.1038/nmeth.3176)
 
 hmmer (pfam/protein databases)
 
