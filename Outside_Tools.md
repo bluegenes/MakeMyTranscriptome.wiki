@@ -21,14 +21,14 @@ Links to documentation & publications for external tools
 
 [HMMER](http://hmmer.janelia.org)  |  [publications page](http://hmmer.janelia.org/publications.html)
 
-[Trinotate](https://trinotate.github.io/)  |  
+[Trinotate](https://trinotate.github.io/) 
 
 ####Optional tools:
   [signalP](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?signalp)  |  doi:[10.1038/nmeth.1701](http://dx.doi.org/10.1038/nmeth.1701)
 
   [TMHMM](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?tmhmm)  |  doi:[10.1006/jmbi.2000.4315](http://dx.doi.org/10.1006/jmbi.2000.4315)
 
-  [RNAmmer](http://www.cbs.dtu.dk/cgi-bin/sw_request?rnammer)  |  doi:[10.1093/nar/gkm160]((http://dx.doi.org/10.1093/nar/gkm160)
+  [RNAmmer](http://www.cbs.dtu.dk/cgi-bin/sw_request?rnammer)  |  doi:[10.1093/nar/gkm160](http://dx.doi.org/10.1093/nar/gkm160)
 
     Installation notes from Trinotate:
         RNAMMER requires the older version of hmmsearch (v2).
@@ -42,7 +42,7 @@ Links to documentation & publications for external tools
 ## Expression Module
 [Salmon](http://combine-lab.github.io/salmon/)  |  doi:[10.1101/021592](http://dx.doi.org/10.1101/021592)
 
-[DESeq2](https://bioconductor.org/packages/release/bioc/html/DESeq2.html)  |  doi:[10.1186/s13059-014-0550-8(http://doi.org/10.1186/s13059-014-0550-8)
+[DESeq2](https://bioconductor.org/packages/release/bioc/html/DESeq2.html)  |  doi:[10.1186/s13059-014-0550-8](http://doi.org/10.1186/s13059-014-0550-8)
 
 [EdgeR](https://bioconductor.org/packages/release/bioc/html/edgeR.html)  |  doi:[10.1093/bioinformatics/btp616](http://doi.org/10.1093/bioinformatics/btp616)
 
