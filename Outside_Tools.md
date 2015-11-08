@@ -1,9 +1,9 @@
 This is like a references page is where we will thank the people who built the tools that MMT uses and provides helpful links and descriptions for each tool.
 
 ## Assembly Module
-Prinseq (trimming)
+[Prinseq](http://prinseq.sourceforge.net)
 
-Trimmomatic (trimming)?
+[Trimmomatic]
 
 Khmer? (diginorm)
 
@@ -21,7 +21,7 @@ cite:
 
 [DIAMOND](https://github.com/bbuchfink/diamond) - BLAST-like mapping
 
-cite: 
+cite: Nature Methods 12, 59–60 (2015) | [doi:10.1038/nmeth.3176](http://dx.doi.org/10.1038/nmeth.3176)
 
 hmmer (pfam/protein databases)
 
@@ -44,5 +44,4 @@ DESeq2
 EdgeR
 
 Sleuth?
-
 
