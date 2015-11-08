@@ -3,10 +3,10 @@ This is like a references page is where we will thank the people who built the t
 ## Assembly Module
 [Prinseq](http://prinseq.sourceforge.net)
 
-[Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic)
+[Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic)  |  
 doi:[10.1093/bioinformatics/btu170](http://dx.doi.org/10.1093/bioinformatics/btu170)
 
-Khmer? (diginorm)
+?[Khmer](http://khmer.readthedocs.org/) | doi:[10.12688/f1000research.6924.1](http://dx.doi.org/10.12688/f1000research.6924.1)
 
 [Trinity](http://trinityrnaseq.github.io) | doi:
 
@@ -16,13 +16,11 @@ Khmer? (diginorm)
 [Transrate](http://hibberdlab.com/transrate/)  |  [bioRxiv preprint](http://biorxiv.org/content/early/2015/06/27/021626)
 
 ## Annotation Module
-[Transdecoder](https://transdecoder.github.io)- ORF prediction
-
-cite:
+[Transdecoder](https://transdecoder.github.io) 
 
 [DIAMOND](https://github.com/bbuchfink/diamond) | doi:[10.1038/nmeth.3176](http://dx.doi.org/10.1038/nmeth.3176)
 
-hmmer (pfam/protein databases)
+[HMMER](http://hmmer.janelia.org)  |  [publications page](http://hmmer.janelia.org/publications.html)
 
 Trinotate (?)
 
