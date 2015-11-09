@@ -14,8 +14,8 @@ Running and Installation:
 
 Advanced Usage:
 * [Advanced Guide to MMT](Advanced Guide to MMT)
-    * [Supervisor Framework](Supervisor Framework)
-    * [Modifying Individual Tools](Modifying Tools)
+    * [Supervisor framework](Supervisor Framework)
+    * [Modifying individual tools](Modifying Tools)
     * [Adding a new tool](Adding_Tools_to_MMT)
 
 [Full List of External Tools and References](Outside_Tools)
