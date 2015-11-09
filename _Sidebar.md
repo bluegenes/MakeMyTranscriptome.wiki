@@ -10,7 +10,7 @@ Running and Installation:
 * [CSV Input](CSV_Input)
 * [Install Instructions](Install_MMT)
     * [Amazon EC2](Using Amazon EC2)
-* [Quick Reference of MMT Command Line Options](Command Line Options)
+* [Command Line Reference](Command Line Options)
 
 Advanced Usage:
 * [Advanced Guide to MMT](Advanced Guide to MMT)
