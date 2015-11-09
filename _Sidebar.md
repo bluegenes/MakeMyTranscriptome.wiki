@@ -18,5 +18,5 @@ Advanced Usage:
     * [Modifying individual tools](Modifying Tools)
     * [Adding a new tool](Adding_Tools_to_MMT)
 
-[Full List of External Tools and References](External Tools)
+[External Tools and References](External Tools)
 
