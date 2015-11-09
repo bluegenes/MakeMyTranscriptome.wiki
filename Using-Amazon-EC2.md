@@ -1,0 +1,1 @@
+info about using amazon ec2 here..
