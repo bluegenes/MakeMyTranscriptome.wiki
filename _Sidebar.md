@@ -10,6 +10,8 @@ Running and Installation:
 * [CSV Input](CSV_Input)
 * [Install Instructions](Install_MMT)
     * [Amazon EC2](Using Amazon EC2)
+    * [Docker](Docker_Install)
+    * [brew](Homebrew_Linuxbrew)
 * [Command Line Reference](Command Line Options)
 
 Advanced Usage:
