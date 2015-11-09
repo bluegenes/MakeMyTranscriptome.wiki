@@ -24,6 +24,8 @@ Links to documentation & publications for external tools
 [Trinotate](https://trinotate.github.io/) 
 
 ####Optional tools:
+These tools are only available free for academic users. The links to academic download are provided below, and support is provided for these results within the MMT framework. However, these tools may be phased out in later versions of the pipeline in favor of fully open-source software.
+
   [signalP](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?signalp)  |  doi:[10.1038/nmeth.1701](http://dx.doi.org/10.1038/nmeth.1701)
 
   [TMHMM](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?tmhmm)  |  doi:[10.1006/jmbi.2000.4315](http://dx.doi.org/10.1006/jmbi.2000.4315)
