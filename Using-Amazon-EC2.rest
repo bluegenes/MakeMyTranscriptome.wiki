@@ -1,0 +1,129 @@
+Setup on an AWS Instance 
+=============================
+
+Starting up an Amazon Web Services (AWS) machine
+---------------------
+
+To start, let's keep compatibility with khmer/the ctb NGS materials...
+
+Start up an m3.xlarge running blank Ubuntu 14.04.  (This gives you 15 GB of
+RAM, plus lots of working disk space on /mnt.)
+
+Log in with MobaXterm or ssh.  (See `using Amazon docs
+<http://angus.readthedocs.org/en/2015/amazon/>`__ for help.)
+
+Install the necessary software::
+
+   sudo apt-get update && \
+   sudo apt-get -y install screen git curl gcc make g++ python-dev unzip \
+        default-jre pkg-config libncurses5-dev r-base-core r-cran-gplots \
+        python-matplotlib python-pip python-virtualenv sysstat fastqc \
+        trimmomatic bowtie samtools blast2 cmake libboost-all-dev liblzma-dev \
+        r-bioc-edgeR hmmer ncbi-blast+-legacy emboss  libbz2-1.0 libbz2-dev \
+        openjdk-6-jre-headless zlib1g-dev
+
+
+Trinity::
+
+   cd 
+   #curl -O https://github.com/trinityrnaseq/trinityrnaseq/archive/v2.1.1.tar.gz
+   wget https://github.com/trinityrnaseq/trinityrnaseq/archive/v2.1.1.tar.gz
+   tar -zxf v2.1.1.tar.gz
+   cd trinityrnaseq-2.1.1/
+   make
+   make plugins
+
+test::
+
+   cd sample_data/test_Trinity_Assembly/
+   ./runMe.sh
+
+
+Install `khmer <http://khmer.readthedocs.org/en/v2.0/>`__::
+
+   cd ~/
+   python2.7 -m virtualenv work
+   source work/bin/activate
+   pip install -U setuptools
+   git clone --branch v2.0 https://github.com/dib-lab/khmer.git
+   cd khmer
+   make install
+
+Clone salmon from github (use CTB's version that's fixed for Boost 1.5.4)::
+
+   cd
+   git clone https://github.com/ctb/salmon.git -b boost1.54
+   cd salmon
+   cmake .
+   make
+   make install
+
+Put Salmon in your path::
+
+   export PATH=$PATH:$HOME/salmon/bin
+   echo 'export PATH=$PATH:$HOME/salmon/bin' >> ~/.bashrc
+
+   export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HOME/salmon/lib
+   echo 'export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$HOME/salmon/lib' >> ~/.bashrc
+
+
+Install Transrate::
+
+   cd
+   curl -O -L https://bintray.com/artifact/download/blahah/generic/transrate-1.0.1-linux-x86_64.tar.gz
+   tar xzf transrate-1.0.1-linux-x86_64.tar.gz
+
+   export PATH=$PATH:$HOME/transrate-1.0.1-linux-x86_64
+   echo 'export PATH=$PATH:$HOME/transrate-1.0.1-linux-x86_64' >> ~/.bashrc
+   export PATH=$PATH:$HOME/transrate-1.0.1-linux-x86_64/bin
+   echo 'export PATH=$PATH:$HOME/transrate-1.0.1-linux-x86_64/bin' >> ~/.bashrc
+
+   transrate --install-deps ref
+
+Install Diamond::
+
+   cd
+   mkdir diamond
+   cd diamond
+
+   wget http://github.com/bbuchfink/diamond/releases/download/v0.7.9/diamond-linux64.tar.gz
+   tar xzf diamond-linux64.tar.gz
+
+   export PATH=$PATH:$HOME/diamond
+   echo 'export PATH=$PATH:$HOME/diamond' >> ~/.bashrc
+
+Install Prinseq::
+
+   cd
+   wget http://downloads.sourceforge.net/project/prinseq/standalone/prinseq-lite-0.20.4.tar.gz 
+   tar zxf prinseq-lite-0.20.4.tar.gz
+
+Install Trimmomatic::
+
+   cd
+   wget http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/Trimmomatic-0.33.zip
+   unzip Trimmomatic-0.33.zip
+
+Install BUSCO::
+
+   cd $HOME
+   curl -O http://busco.ezlab.org/files/BUSCO_v1.1b1.tar.gz
+   tar -zxf BUSCO_v1.1b1.tar.gz
+   cd BUSCO_v1.1b1/
+   chmod +x BUSCO_v1.1b1.py
+   export PATH=$PATH:$(pwd)
+
+    ---> note, need to call with "python3 BUSCO_v1.1b1.py -h
+
+
+Install Transdecoder::
+
+   wget https://github.com/TransDecoder/TransDecoder/archive/2.0.1.tar.gz
+   tar zxf 2.0.1.tar.gz
+   cd TransDecoder-2.0.1
+   make
+
+test::
+
+   cd sample_data
+   ./runMe.sh
