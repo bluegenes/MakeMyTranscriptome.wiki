@@ -1,19 +1,22 @@
 [MMT Overview](Home)
+* [Full Pipeline](Full_tool)
+    * [Assembly](Assembly_tool)  
+    * [Annotation](Annotation_tool) 
+    * [Quality](Quality_tool) 
+    * [Expression](Expression_tool)  
 
-- [Full Pipeline](Full_tool)
+Running and Installation: 
+* [Quick Start](Quick Start Guide) 
+* [CSV Input](CSV_Input)
+* [Install Instructions](Install_MMT)
+    * [Amazon EC2](Using Amazon EC2)
+* [Quick Reference of MMT Command Line Options](Command Line Options)
 
-    - [Assembly](Assembly_tool)  
+Advanced Usage:
+* [Advanced Guide to MMT](Advanced Guide to MMT)
+    * [Supervisor Framework](Supervisor Framework)
+    * [Modifying Individual Tools](Modifying Tools)
+    * [Adding a new tool](Adding_Tools_to_MMT)
 
-    - [Annotation](Annotation_tool) 
+[Full List of External Tools and References](Outside_Tools)
 
-    - [Quality](Quality_tool) 
-
-    - [Expression](Expression_tool)  
-
-Running and Installation:  
-
-- [Amazon EC2](Using Amazon EC2)
-
-    - [Install Instructions](Install_MMT)
-
-[Advanced](Advanced Guide to MMT)
