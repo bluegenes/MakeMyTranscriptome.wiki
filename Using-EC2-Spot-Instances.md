@@ -1,0 +1,3 @@
+--> need to add support for EC2 spot instances. This likely just requires a script for shut-down contingency and re-start contingency. (shut-down) .. shouldn't be an issue *if* the data is being written to an attached external volume. Key here is that we can't write to scratch, because there's no way we could copy over all the data in 2mins.. 
+
+Re-start should be 1. reattach the external volume, 2. re-run the original command to restart the pipeline
