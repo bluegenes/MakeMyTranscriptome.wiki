@@ -2,6 +2,7 @@
 * [Full Pipeline](Full_tool)
     * [Assembly](Assembly_tool)  
     * [Annotation](Annotation_tool) 
+        * [Annotation Output](Annotation_Table)
     * [Quality](Quality_tool) 
     * [Expression](Expression_tool)  
 
