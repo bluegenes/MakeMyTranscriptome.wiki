@@ -3,6 +3,7 @@
     * [Assembly](Assembly_tool)  
     * [Annotation](Annotation_tool) 
         * [Annotation Output](Annotation_Table)
+        * [Manage & Update Databases](Manage_Databases)
     * [Quality](Quality_tool) 
     * [Expression](Expression_tool)  
 
@@ -23,4 +24,3 @@ Advanced Usage:
     * [Adding a new tool](Adding_Tools_to_MMT)
 
 [External Tools and References](External Tools)
-
