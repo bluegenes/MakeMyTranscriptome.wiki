@@ -1,9 +1,10 @@
+Coming soon:
 If running Ubuntu Linux with root access, you can use the following to download all required tools:
 ```
 mmt tools
 ```
 
-If you want to perform the installation manually, copy and paste the following into your terminal:
+Otherwise:
 
 Install the necessary software::
 
