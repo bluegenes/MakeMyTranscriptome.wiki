@@ -4,13 +4,7 @@ Setup on an AWS Instance
 Starting up an Amazon Web Services (AWS) machine
 ---------------------
 
-To start, let's keep compatibility with khmer/the ctb NGS materials...
-
-Start up an m3.xlarge running blank Ubuntu 14.04.  (This gives you 15 GB of
-RAM, plus lots of working disk space on /mnt.)
-
-Log in with MobaXterm or ssh.  (See `using Amazon docs
-<http://angus.readthedocs.org/en/2015/amazon/>`__ for help.)
+(Ubuntu 14.04)
 
 Install the necessary software::
 
