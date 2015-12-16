@@ -1,3 +1,0 @@
-We currently recommend using [Amazon EC2](https://aws.amazon.com) to run MMT: instructions [here](Using Amazon EC2).
-
- Support will be added for Docker installation and Homebrew/Linuxbrew installations at some point...
