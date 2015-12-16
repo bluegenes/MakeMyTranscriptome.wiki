@@ -3,9 +3,11 @@
     * [Assembly](Assembly_tool)  
     * [Annotation](Annotation_tool) 
         * [Annotation Output](Annotation_Table)
-        * [Update Databases](Manage_Databases)
     * [Quality](Quality_tool) 
     * [Expression](Expression_tool)  
+* [Database Manager](Manage_Databases)
+* [Tool Manager](Manage_tools)
+    
 
 Running and Installation: 
 * [Quick Start](Quick Start Guide) 
