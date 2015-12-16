@@ -5,8 +5,6 @@ Links to documentation & publications for external tools
 
 [Trimmomatic](http://www.usadellab.org/cms/?page=trimmomatic)  |  doi:[10.1093/bioinformatics/btu170](http://dx.doi.org/10.1093/bioinformatics/btu170)
 
-?[Khmer](http://khmer.readthedocs.org/) | doi:[10.12688/f1000research.6924.1](http://dx.doi.org/10.12688/f1000research.6924.1)
-
 [Trinity](http://trinityrnaseq.github.io) | doi:
 
 ## Quality Module
@@ -21,7 +19,6 @@ Links to documentation & publications for external tools
 
 [HMMER](http://hmmer.janelia.org)  |  [publications page](http://hmmer.janelia.org/publications.html)
 
-[Trinotate](https://trinotate.github.io/) 
 
 ####Optional tools:
 These tools are only available free for academic users. The links to academic download are provided below, and support is provided for these results within the MMT framework. However, these tools may be phased out in later versions of the pipeline in favor of fully open-source software.
