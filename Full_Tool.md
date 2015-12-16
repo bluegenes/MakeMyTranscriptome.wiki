@@ -1,5 +1,24 @@
-## Input
-The Full tool is a virtual pipeline that staples the other three pipelines (Assembly, Annotation, and Expression) together and enables you to run everything using a single        command. When provided with reads, the Full pipeline will generate an assembly from your reads, annotate the assembly it created, then proceed to perform differential expression  analysis on the resultant assembly and reads. Because it performs a differential expression analysis, you must provide some metadata describing your reads. This metadata must be  specified using the [CSV input format](CSV_input). Because this pipeline uses the same logic as each of the smaller tools, all parameters for each of the tools are available. To  execute the Full pipeline, call
+## Full
+
+The Full tool is a smart virtual pipeline that runs the other modules, depending on what input is provided. To run all modules, a [CSV file](CSV_input) must be provided that contains paths to the FASTQ files and metadata that will enable basic differential expression analysis. This will execute Assembly, followed by Quality, Annotation and Expression.
+
+To see all options for the full pipeline:
+```
+mmt full -h
+```
+Simplest run:
+```
+mmt full --csv <inputCSV> 
+```
+You can provide a name for the assembly with the --out 
+
+
+
+
+When FASTQ reads are provided either via --csv or --fastq1/--fastq2/--unpaired, MMT full will generate an assembly, assess the quality and annotate the assembly. If --csv is provided, MMT will also run a basic differential expression analysis. 
+
+When a FASTA assembly is provided via --assembly, MMT full will assess and annotate the assembly. If --csv is provided, basic differential expression will be run.
+(Assembly, Annotation, and Expression) together and enables you to run everything using a single        command. When provided with reads, the Full pipeline will generate an assembly from your reads, annotate the assembly it created, then proceed to perform differential expression  analysis on the resultant assembly and reads. Because it performs a differential expression analysis, you must provide some metadata describing your reads. This metadata must be  specified using the . Because this pipeline uses the same logic as each of the smaller tools, all parameters for each of the tools are available. To  execute the Full pipeline, call
 ```
 python pipeline.py full [INPUT] [OPTIONS] [FLAGS]
 
