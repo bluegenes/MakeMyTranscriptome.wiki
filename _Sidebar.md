@@ -12,7 +12,7 @@
 Running and Installation: 
 * [Quick Start](Quick Start Guide) 
 * [CSV Input](CSV_Input)
-* [Install Instructions](Install tools used by MMT)
+* [Install Instructions](Install)
 * [Command Line Reference](Command Line Options)
 
 Advanced Usage:
