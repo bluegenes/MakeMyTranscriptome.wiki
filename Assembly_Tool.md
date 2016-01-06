@@ -1,7 +1,7 @@
 ## Input
 The Assembly tool is a pipeline that generates an assembly from a set of fastq reads. To execute the assembly tool, call
 ```
-python pipeline.py assembly [INPUT] [OPTIONS] [FLAGS]
+mmt assembly [INPUT] [OPTIONS] [FLAGS]
 
 
 Input - At least one of the following must be provided.
