@@ -1,4 +1,4 @@
-###MakeMyTranscriptome (MMT) is an automated pipeline for *de novo* transcriptomics.
+###MakeMyTranscriptome (MMT): an automated pipeline for *de novo* transcriptomics.
 
 MMT is composed of four principle modules: 
 - **assembly** - assemble input reads into a transcriptome
@@ -52,12 +52,23 @@ out_dir
 
 For further information. consult the wiki pages for each of the individual modules
 
-[Full](Full_tool)  
-[Assembly](Assembly_tool)  
-[Annotation](Annotation_tool)  
-[Expression](Expression_tool)
-[Quality](Quality_tool)  
+**Helper Modules**:  
+ [Full](Full_tool): run all individual modules   
+ [Setup](Setup_wrapper): download tools and databases  
 
-Helper Modules:
-[Databases](Database_module)
-[Tools](Tools_module)
+**Individual Modules**:  
+ [Assembly](Assembly_tool)  
+ [Annotation](Annotation_tool)  
+ [Expression](Expression_tool)  
+ [Quality](Quality_tool)  
+ [Databases](Database_module)  
+ [Tools](Tools_module)  
+
+ 
+
+
+
+
+
+ 
+  
