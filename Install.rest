@@ -1,5 +1,5 @@
 Coming soon:
-If running Ubuntu Linux with root access, you can use the following to download all required tools:
+If running Ubuntu Linux, you can use the following to download most of the external tools leveraged by MMT:
 ```
 mmt tools
 ```
