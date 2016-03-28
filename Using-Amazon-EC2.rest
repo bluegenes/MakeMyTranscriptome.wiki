@@ -24,7 +24,7 @@ Install required python libraries::
 
 Make MMT writeable::
 
-   find MakeMyTranscriptome -type d -exec chmod 777 {} \;
+   sudo find MakeMyTranscriptome -type d -exec chmod 777 {} \;
 
 
 Setup MMT (Install Software and Download Databases)::
