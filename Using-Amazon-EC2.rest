@@ -22,9 +22,12 @@ Install required python libraries::
    sudo pip install Fadapa
 
 
+Make MMT writeable::
+
+   find MakeMyTranscriptome -type d -exec chmod 777 {} \;
+
 
 Setup MMT (Install Software and Download Databases)::
 
    cd MakeMyTranscriptome
    ./mmt setup --install
-
