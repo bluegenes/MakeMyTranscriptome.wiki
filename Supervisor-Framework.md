@@ -1,4 +1,6 @@
-MMT was constructed using a custom job manager called EasyTasks. EasyTasks is a simple package that allows for the creation of Task objects, the basic functional unit of a pipeline, and Supervisor objects, a manager capable of intelligent execution of Task objects and other Supervisor objects. Detailed descriptions of the EasyTask objects and methods are below.
+MMT was constructed using a custom job manager called EasyTasks. EasyTasks is a simple package that allows for the creation of Task objects, the basic functional unit of a pipeline, and Supervisor objects, a manager capable of intelligent execution of Task objects and other Supervisor objects. Using Supervisor and Task objects is very simple. 
+
+A detailed descriptions of the EasyTask objects and methods are below.
 
 	class Task
 	 |  Object that acts as the basic unit of a pipeline. Command line jobs
@@ -6,7 +8,9 @@ MMT was constructed using a custom job manager called EasyTasks. EasyTasks is a 
 	 |  
 	 |  Methods defined here:
 	 |  
-	 |  __init__(self, command, dependencies=[], targets=[], cpu=1, name='Anonymous_Task', stderr=None, stdout=None, error_check=<function not_zero>, max_wall_time=inf)
+	 |  __init__(self, command, dependencies=[], targets=[], cpu=1, 
+	             name='Anonymous_Task', stderr=None, stdout=None, 
+	             error_check=<function not_zero>, max_wall_time=inf)
 	 |      The __init__ for the Task object has nine parameters described below:
 	 |      command -
 	 |          a string representation of the cmd line command to be executed.
@@ -115,7 +119,8 @@ MMT was constructed using a custom job manager called EasyTasks. EasyTasks is a 
 	 |  
 	 |  Methods defined here:
 	 |  
-	 |  __init__(self, tasks=[], dependencies=[], cpu=inf, name='Supervisor', delay=1, force_run=False, email=None, email_interval=30, log=None)
+	 |  __init__(self, tasks=[], dependencies=[], cpu=inf, name='Supervisor',
+	             delay=1, force_run=False, email=None, email_interval=30, log=None)
 	 |      the __init__ for the Superviosr object has nine paramters
 	 |      described below.
 	 |      tasks -
