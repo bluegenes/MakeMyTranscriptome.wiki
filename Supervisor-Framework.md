@@ -3,7 +3,6 @@ MMT was constructed using a custom job manager called EasyTasks. EasyTasks is a 
     t1 = Task('python script_one.py input_file.txt > output.txt',
               dependencies=[],
               targets=['output.txt'],
-              cpu=1,
               name='first_task',
               stderr='first_task.err_log')
     t2 = Task('python script_two.py output.txt -o final_file.fa --cpu 20',
@@ -18,6 +17,8 @@ MMT was constructed using a custom job manager called EasyTasks. EasyTasks is a 
                     email='my_email@place.com',
                     log='example_supervisor.run_log')
     s1.run()
+
+In the above python code, we first defnie a task, t1, that is going to execute a python script on some input file, input_file.txt. We take care that the targets for the task are declared correctly, and fill out the rest of the information related to the job. We then define another task, t2, which is dependant on the first task, because it needs the output from the first task. This second task will also execute some python script, but this python script is parallelized, meaning we need to tell the task object what the cpu usage of the task is. we then define a supervisor, s1, which is going to execute all of the aforementioned tasks, and give it an email so it can inform us when the job is completed. We then execute all tasks by calling s1.run().
 
 A detailed descriptions of the EasyTask objects and methods are below.
 
