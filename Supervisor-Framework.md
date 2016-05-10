@@ -6,7 +6,7 @@ MMT was constructed using a custom job manager called EasyTasks. EasyTasks is a 
               cpu=1,
               name='first_task',
               stderr='first_task.err_log')
-    t2 = Task('python output.txt -o final_file.fa --cpu 20',
+    t2 = Task('python script_two.py output.txt -o final_file.fa --cpu 20',
               dependencies=[t1],
               targets=['final_file.fa'],
               cpu=20,
