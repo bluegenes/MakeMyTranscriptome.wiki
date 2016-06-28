@@ -1,0 +1,1 @@
+MMT will manage databases itself by default, installing only the databases that will be used by any given MMT run and only if they are not already installed. However it is also possible to manually configure the databases using a json file, "db_config.json".
